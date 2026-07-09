@@ -1,0 +1,11 @@
+streamlit
+numpy
+pandas
+statsmodels
+scipy
+plotly
+kaleido
+python-docx
+openpyxl
+anthropic
+scikit-learn
